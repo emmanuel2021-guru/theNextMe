@@ -1,0 +1,9 @@
+# Node dependencies
+node_modules/
+
+# Environment variables (Never commit your secrets!)
+.env
+
+# OS generated files (Good practice to include)
+.DS_Store
+Thumbs.db
